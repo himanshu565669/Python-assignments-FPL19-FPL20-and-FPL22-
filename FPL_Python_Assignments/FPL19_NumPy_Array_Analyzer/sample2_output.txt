@@ -1,0 +1,1 @@
+Maximum: 5\nMinimum: -10\nMean: -2.50\nElements at indices 1, 3, 5, ...: [  0 -10]\nArray after adding 5: [ 0  5 10 -5]\n

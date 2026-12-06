@@ -1,0 +1,1 @@
+4\nZara 80 90\nAman 80 85\nRiya 70 75\nDev 80 95\n

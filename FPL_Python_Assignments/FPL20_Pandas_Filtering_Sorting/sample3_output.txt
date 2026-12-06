@@ -1,0 +1,7 @@
+Eligible Students:
+Name Marks Attendance
+Aman 80 85
+Dev 80 95
+Zara 80 90
+Riya 70 75
+Total Eligible: 4
